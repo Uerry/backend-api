@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "430992576749",
+    "project_id": "appez1",
+    "storage_bucket": "appez1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:430992576749:android:5703db2b779991f767fce4",
+        "android_client_info": {
+          "package_name": "com.example.baikt3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmXmbYGbJ0MDXC7A5q_yvz4ZcKuE25Ssg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:430992576749:android:53f61c3e1b37d10c67fce4",
+        "android_client_info": {
+          "package_name": "com.example.store_manage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmXmbYGbJ0MDXC7A5q_yvz4ZcKuE25Ssg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
